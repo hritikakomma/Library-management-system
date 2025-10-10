@@ -31,7 +31,7 @@ Build a simple library management page where <br>
 
 # Deployment
 GITHUB <br />
-Netlify (www.netlify.com) <br />
+
 
  <br />  <br />
  # Screenshots
